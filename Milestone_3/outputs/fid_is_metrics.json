@@ -1,0 +1,12 @@
+{
+  "fid": 230.409,
+  "is_mean": 12.512,
+  "is_std": 26.723,
+  "n_images": 500,
+  "settings": {
+    "guidance": 10,
+    "steps": 50,
+    "sampler": "ddim",
+    "schedule": "cosine"
+  }
+}

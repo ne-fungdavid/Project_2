@@ -3,8 +3,13 @@ Milestone_1/dataset_memo.md
 Milestone_1/proposal.md
 
 # Future Milestones (kept out of git)
-Milestone_3/
 Milestone_4/
+
+# Milestone 3: Canvas-submitted report + heavy FID/IS reference sets (not in repo)
+Milestone_3/final_report_draft.md
+Milestone_3/outputs/reference/
+Milestone_3/outputs/sd_baseline_eval/
+Milestone_3/outputs/ours_512_upscaled/
 
 # Abandoned SD1.5-finetune archive (kept local)
 Milestone_2_old/
