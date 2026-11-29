@@ -1,21 +1,21 @@
 prompt,category,clip_align,time_s
-this is a scene in a subway station where two people are sitting on a bench waiting for the train.,people,0.1638,0.52
-a girl and boy hug each other near a doorway.,people,0.1781,0.54
-a man is kneeling on a metal roof and is looking over a structure on the roof.,people,0.1843,0.51
-"man seated in a uniform that says ""polizes"" on the shoulder looking out a window with a clipboard, some papers, and a computer in front of him.",people,0.148,0.49
-a young child is sitting in a swing at a playground.,people,0.1329,0.5
-a brown dog swimming for a stick in the water.,action,0.169,0.51
-green sports field with players beneath blue sky with pink clouds,outdoor,0.1285,0.5
-a woman is hauling up a bucket or bottle using a rope which is suspended from a window.,people,0.1459,0.49
-a woman in a green plaid coat is standing in front of a bank of washers in a laundromat.,people,0.1295,0.51
-a black and brown dog with a brown dog in a grassy field with patches of white.,outdoor,0.1426,0.5
-a man with long hair and a green striped shirt talks to a woman who is listening intently.,people,0.1482,0.5
-six men in red t-shirts with white stars on the back of them are holding drums and drumsticks.,action,0.1772,0.48
-children drive colorful play cars at an amusement park with a little help from some adults.,people,0.1735,0.5
+this is a scene in a subway station where two people are sitting on a bench waiting for the train.,people,0.1638,0.5
+a girl and boy hug each other near a doorway.,people,0.1781,0.71
+a man is kneeling on a metal roof and is looking over a structure on the roof.,people,0.1843,0.48
+"man seated in a uniform that says ""polizes"" on the shoulder looking out a window with a clipboard, some papers, and a computer in front of him.",people,0.148,0.47
+a young child is sitting in a swing at a playground.,people,0.1329,0.47
+a brown dog swimming for a stick in the water.,action,0.169,0.47
+green sports field with players beneath blue sky with pink clouds,outdoor,0.1285,0.47
+a woman is hauling up a bucket or bottle using a rope which is suspended from a window.,people,0.1459,0.47
+a woman in a green plaid coat is standing in front of a bank of washers in a laundromat.,people,0.1295,0.47
+a black and brown dog with a brown dog in a grassy field with patches of white.,outdoor,0.1426,0.47
+a man with long hair and a green striped shirt talks to a woman who is listening intently.,people,0.1482,0.47
+six men in red t-shirts with white stars on the back of them are holding drums and drumsticks.,action,0.1772,0.47
+children drive colorful play cars at an amusement park with a little help from some adults.,people,0.1735,0.47
 unhappy-looking people standing outside in a tightly-packed line against a yellow fence.,people,0.1542,0.47
-man dressed in a winter coat and a hat steps out of his bright red car.,people,0.1723,0.48
+man dressed in a winter coat and a hat steps out of his bright red car.,people,0.1723,0.47
 "one guy and one girl playing trivia pursuit, on the floor beside a fireplace.",people,0.1282,0.47
-"two people, wearing coats, sitting in a green field next to a tree, facing the mountains.",people,0.1676,0.48
+"two people, wearing coats, sitting in a green field next to a tree, facing the mountains.",people,0.1676,0.47
 "behind a blue fence, a group of people prepare to serve some tennis balls.",people,0.2024,0.47
-"a barefoot person in a yellow shirt, blue pants and tan hat sweeps a checkered floor.",people,0.1767,0.48
-a man is standing inside a building under construction filled with bricks and various tools.,people,0.1805,0.48
+"a barefoot person in a yellow shirt, blue pants and tan hat sweeps a checkered floor.",people,0.1767,0.47
+a man is standing inside a building under construction filled with bricks and various tools.,people,0.1805,0.47
