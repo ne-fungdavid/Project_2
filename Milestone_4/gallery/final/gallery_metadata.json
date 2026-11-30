@@ -1,0 +1,570 @@
+[
+  {
+    "index": 0,
+    "type": "baseline",
+    "prompt": "two young guys with shaggy hair look at their hands while hanging out in the yard.",
+    "illustrates": "two people; pose and hand detail",
+    "ground_truth": "data/curated/0",
+    "seed": 42,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 42,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 1,
+    "type": "baseline",
+    "prompt": "a man wearing a yellow shirt and tan pants plays golf outside while being watched by other people.",
+    "illustrates": "sports action; multiple people; colour cue (yellow shirt)",
+    "ground_truth": "data/curated/367",
+    "seed": 43,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 43,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 2,
+    "type": "baseline",
+    "prompt": "three people wearing colorful costumes and masks sitting between two stone statues.",
+    "illustrates": "group of costumed figures; masks and stone statues",
+    "ground_truth": "data/curated/729",
+    "seed": 44,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 44,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 3,
+    "type": "baseline",
+    "prompt": "a man in jeans and a white t-shirt chops up vegetables in a kitchen.",
+    "illustrates": "indoor action scene; kitchen and food",
+    "ground_truth": "data/curated/1085",
+    "seed": 45,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 45,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 4,
+    "type": "baseline",
+    "prompt": "a man with a white shirt and rubber boots is climbing on tanks in order to retrieve items from a specific tank.",
+    "illustrates": "unusual scene; vehicles and climbing action",
+    "ground_truth": "data/curated/1452",
+    "seed": 46,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 46,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 5,
+    "type": "baseline",
+    "prompt": "the girl is wearing a white shirt with pink skirt, and she is standing in front of a house.",
+    "illustrates": "single person; clothing colours; house backdrop",
+    "ground_truth": "data/curated/1807",
+    "seed": 47,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 47,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 6,
+    "type": "baseline",
+    "prompt": "a young man, in a baseball cap and blue striped shirt, is playing the guitar.",
+    "illustrates": "music; instrument and playing pose",
+    "ground_truth": "data/curated/2166",
+    "seed": 48,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 48,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 7,
+    "type": "baseline",
+    "prompt": "a woman in a red hat sits on a winding purple and bright green bench with a bush in the background.",
+    "illustrates": "vivid colour cues (red hat, purple and green bench)",
+    "ground_truth": "data/curated/2524",
+    "seed": 49,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 49,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 8,
+    "type": "baseline",
+    "prompt": "a boy in blue and red goggles is swimming.",
+    "illustrates": "action in water; goggles",
+    "ground_truth": "data/curated/2873",
+    "seed": 50,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 50,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 9,
+    "type": "baseline",
+    "prompt": "a girl in a purple dress smiling as she climbs an indoor rock wall.",
+    "illustrates": "indoor action; rock climbing",
+    "ground_truth": "data/curated/3231",
+    "seed": 51,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 51,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 10,
+    "type": "baseline",
+    "prompt": "the little boy with the yellow stripe on his hat is in the snow.",
+    "illustrates": "snow scene; small human subject",
+    "ground_truth": "data/curated/3586",
+    "seed": 52,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 52,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 11,
+    "type": "baseline",
+    "prompt": "a black dog is attempting to catch a thrown object that is red.",
+    "illustrates": "animal action; colour cue (red object)",
+    "ground_truth": "data/curated/3933",
+    "seed": 53,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 53,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 12,
+    "type": "baseline",
+    "prompt": "a crowded stadium is full of people watching an event.",
+    "illustrates": "crowd; large-scale scene",
+    "ground_truth": "data/curated/4288",
+    "seed": 54,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 54,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 13,
+    "type": "baseline",
+    "prompt": "a fluffy dog plays with a small toy in a living room.",
+    "illustrates": "indoor scene; small animal and toy",
+    "ground_truth": "data/curated/4639",
+    "seed": 55,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 55,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 14,
+    "type": "baseline",
+    "prompt": "a man in a yellow reflective vest squats on a lawn while using on a cellphone.",
+    "illustrates": "outdoor scene; crouched pose; small object",
+    "ground_truth": "data/curated/4993",
+    "seed": 56,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 56,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 15,
+    "type": "baseline",
+    "prompt": "a man is standing inside a building under construction filled with bricks and various tools.",
+    "illustrates": "indoor construction site; cluttered background",
+    "ground_truth": "data/curated/5349",
+    "seed": 57,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "reused Milestone 2 baseline gallery"
+    },
+    "sd_v1_5": {
+      "img_size": 512,
+      "steps": 50,
+      "guidance": 10.0,
+      "seed": 57,
+      "negative_prompt": "",
+      "source": "reused Milestone 3 sd_baseline"
+    }
+  },
+  {
+    "index": 16,
+    "type": "held-out",
+    "prompt": "this is a scene in a subway station where two people are sitting on a bench waiting for the train.",
+    "illustrates": "held-out prompt: people waiting in a subway station",
+    "ground_truth": "data/curated/4817",
+    "seed": 42,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "generated here (7.1s)"
+    },
+    "sd_v1_5": null
+  },
+  {
+    "index": 17,
+    "type": "held-out",
+    "prompt": "a photo of a woman in a black coat standing in front of a large two-paneled photo depicting a woman in a gray dress looking down with her hand in a bag.",
+    "illustrates": "held-out prompt: photo-within-photo composition",
+    "ground_truth": "data/curated/4893",
+    "seed": 43,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "generated here (7.1s)"
+    },
+    "sd_v1_5": null
+  },
+  {
+    "index": 18,
+    "type": "held-out",
+    "prompt": "one black man, outside, painting blue letters on a white wall that is part of a building.",
+    "illustrates": "held-out prompt: outdoor action (painting letters on a wall)",
+    "ground_truth": "data/curated/4969",
+    "seed": 44,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "generated here (7.2s)"
+    },
+    "sd_v1_5": null
+  },
+  {
+    "index": 19,
+    "type": "held-out",
+    "prompt": "crowd waiting on main street subway platform for a train.",
+    "illustrates": "held-out prompt: crowd waiting on a subway platform",
+    "ground_truth": "data/curated/5045",
+    "seed": 45,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "generated here (7.7s)"
+    },
+    "sd_v1_5": null
+  },
+  {
+    "index": 20,
+    "type": "held-out",
+    "prompt": "two young children wearing warm coats and hoods walk hand in hand in the street in front of a building with one small bit of red graffiti while a woman looks in their direction.",
+    "illustrates": "held-out prompt: children walking; busy street scene",
+    "ground_truth": "data/curated/5120",
+    "seed": 46,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "generated here (9.0s)"
+    },
+    "sd_v1_5": null
+  },
+  {
+    "index": 21,
+    "type": "held-out",
+    "prompt": "people in front of waterfront, 3 people are sitting down facing each other as a young boy runs and 2 people walk towards the water.",
+    "illustrates": "held-out prompt: waterfront crowd; several simultaneous actions",
+    "ground_truth": "data/curated/5194",
+    "seed": 47,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "generated here (7.0s)"
+    },
+    "sd_v1_5": null
+  },
+  {
+    "index": 22,
+    "type": "held-out",
+    "prompt": "a boy in jeans is sitting on rocks while an older women in a red top holding a straw hat stands behind him on the rocks which is next to a lake.",
+    "illustrates": "held-out prompt: rocks by a lake; two people, colour cues",
+    "ground_truth": "data/curated/5271",
+    "seed": 48,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "generated here (7.1s)"
+    },
+    "sd_v1_5": null
+  },
+  {
+    "index": 23,
+    "type": "held-out",
+    "prompt": "a woman wearing a tan overcoat and black boots is walking down the street while carrying a white bag over her right shoulder.",
+    "illustrates": "held-out prompt: pedestrian on a street; clothing colours (tan overcoat)",
+    "ground_truth": "data/curated/5348",
+    "seed": 49,
+    "checkpoint": "final (epoch 1000)",
+    "generation": {
+      "model": "CLIP L/14 text-conditional DDPM (from scratch)",
+      "img_size": 64,
+      "sampler": "ddim",
+      "steps": 50,
+      "schedule": "cosine",
+      "guidance": 10,
+      "source": "generated here (7.1s)"
+    },
+    "sd_v1_5": null
+  }
+]

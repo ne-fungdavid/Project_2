@@ -1,0 +1,17 @@
+index,prompt,tag,gt_id,seed,ours_source,sd_source,row_image
+0,two young guys with shaggy hair look at their hands while hanging out in the yard.,shared baseline 01/16,0,42,reused M3 output,reused M3 sd_baseline,demo_rows/row_00.png
+1,a man wearing a yellow shirt and tan pants plays golf outside while being watched by other people.,shared baseline 02/16,367,43,reused M3 output,reused M3 sd_baseline,demo_rows/row_01.png
+2,a man in jeans and a white t-shirt chops up vegetables in a kitchen.,shared baseline 04/16,1085,45,reused M3 output,reused M3 sd_baseline,demo_rows/row_02.png
+3,a man with a white shirt and rubber boots is climbing on tanks in order to retrieve items from a specific tank.,shared baseline 05/16,1452,46,reused M3 output,reused M3 sd_baseline,demo_rows/row_03.png
+4,a woman in a red hat sits on a winding purple and bright green bench with a bush in the background.,shared baseline 08/16,2524,49,reused M3 output,reused M3 sd_baseline,demo_rows/row_04.png
+5,a boy in blue and red goggles is swimming.,shared baseline 09/16,2873,50,reused M3 output,reused M3 sd_baseline,demo_rows/row_05.png
+6,a black dog is attempting to catch a thrown object that is red.,shared baseline 12/16,3933,53,reused M3 output,reused M3 sd_baseline,demo_rows/row_06.png
+7,a crowded stadium is full of people watching an event.,shared baseline 13/16,4288,54,reused M3 output,reused M3 sd_baseline,demo_rows/row_07.png
+8,a fluffy dog plays with a small toy in a living room.,shared baseline 14/16,4639,55,reused M3 output,reused M3 sd_baseline,demo_rows/row_08.png
+9,a man is standing inside a building under construction filled with bricks and various tools.,shared baseline 16/16,5349,57,reused M3 output,reused M3 sd_baseline,demo_rows/row_09.png
+10,this is a scene in a subway station where two people are sitting on a bench waiting for the train.,held-out (unseen in training),4817,42,generated here (0.6s),generated here (8.2s),demo_rows/row_10.png
+11,"one black man, outside, painting blue letters on a white wall that is part of a building.",held-out (unseen in training),4969,44,generated here (0.5s),generated here (3.1s),demo_rows/row_11.png
+12,"people in front of waterfront, 3 people are sitting down facing each other as a young boy runs and 2 people walk towards the water.",held-out (unseen in training),5194,47,generated here (0.5s),generated here (3.0s),demo_rows/row_12.png
+13,a woman wearing a tan overcoat and black boots is walking down the street while carrying a white bag over her right shoulder.,held-out (unseen in training),5348,49,generated here (0.5s),generated here (3.1s),demo_rows/row_13.png
+14,a red bicycle leaning against a brick wall on a sunny day,pasted prompt (novel),,42,generated here (0.5s),generated here (3.1s),demo_rows/row_14.png
+15,a cat sleeping on a windowsill next to a cup of coffee,pasted prompt (novel),,42,generated here (0.5s),generated here (3.0s),demo_rows/row_15.png
