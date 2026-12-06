@@ -43,6 +43,7 @@ Finalisation & live demo:
   1. *Ours vs SD v1.5 side-by-side rows* — 14 rows by default: 10 shared baseline prompts rendered instantly from the committed M3 outputs (same prompts, seeds `42+i`, settings) + 4 held-out prompts (evenly spaced from the 10% validation split) generated live (~0.5 s each); a `PASTE_PROMPTS` cell accepts 1–20 additional novel prompts (no ground-truth panel — both ours and SD v1.5 are generated live). Every row is logged to `Milestone_4/gallery/demo_manifest.csv` (prompt, seed, parameters, timings).
   2. *Ours standalone* — one free-form prompt → one 64×64 image (~0.5 s).
   3. *Guidance-scale sensitivity* — the same prompt at guidance 1 / 7.5 / 15.
+- **`Milestone_4/Comparison20.ipynb`** — builds the 20-row comparison figure `gallery/comparison20_grid.png`: the prompt across each row above four labeled panels (Ground Truth 512 | Ours 64×64 | SD v1.5 512×512 | SD v1.5 native 64×64). Rows 1-16 are the shared Milestone 1-3 baseline set (ours/SD-512 reused from the M3 run; the native-64 SD renders re-made with M3 arm-3 settings, seeds `42+i`) and rows 17-20 are the extra images 1000 / 2000 / 3000 / 4000. Reuses `build_gallery.py` for every model and setting; generated panels are cached in `gallery/comparison20_cache/` (committed), so re-runs are instant.
 - **`Milestone_4/build_gallery.py`** — the small script that records prompt / seed / parameters per example and builds the 24-example labeled gallery in `Milestone_4/gallery/final/`: 16 shared examples (Ground Truth | Ours 64×64 | SD v1.5 512×512) + 8 held-out examples (Ground Truth | Ours, drawn from the 10% validation split and not part of the shared 16-prompt set), each panel labeled with prompt, model, resolution, and seed; `gallery_metadata.json` adds a per-example "what it illustrates" note.
 
 ```bash
@@ -74,12 +75,15 @@ Project_2/
 │   └── outputs/                    # 500+500 image sets, SD baselines, metrics, grids (gitignored)
 └── Milestone_4/
     ├── Demo.ipynb                  # live demo: side-by-side rows, live prompt, guidance sweep
+    ├── Comparison20.ipynb          # 20-prompt × 4-arm comparison figure builder
     ├── build_gallery.py            # 24-example labeled gallery builder (M4_DEVICE=cpu fallback)
     ├── gallery/
     │   ├── final/                    # 24 labeled example panels (committed)
     │   │   └── gallery_metadata.json # per-example prompt, seed, params, note
     │   ├── demo_rows/                # demo row images + demo_manifest.csv
     │   ├── live/                     # Task 2 standalone live prompt image
+    │   ├── comparison20_grid.png     # single tall figure: 20 rows × 4 panels
+    │   ├── comparison20_cache/       # generated panels (ours/SD for extra images, native-64 set)
     │   └── guidance_demo/            # Task 3 guidance 1/7.5/15 images
     └── (final_report.md and slides_outline.md are local-only, gitignored)
 ```

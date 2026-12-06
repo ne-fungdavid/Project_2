@@ -266,10 +266,13 @@ def generate(model, diff, caption, seed, clip_model, clip_processor, img_size):
                              device=DEVICE, img_size=img_size, channels=3)
     return tensor_to_pil(x), time.time() - t0
 
-def sd_generate(sd_pipe, caption, seed):
-    """SD v1.5 with the Milestone 1 settings (512x512, guidance 10.0, 50 steps)."""
+def sd_generate(sd_pipe, caption, seed, height=512, width=512):
+    """SD v1.5 with the Milestone 1 settings (guidance 10.0, 50 steps, negative "").
+
+    Default 512x512; pass 64/64 for the Milestone 3 'arm 3' native-64 renders.
+    """
     result = sd_pipe(prompt=caption, negative_prompt="", num_inference_steps=50,
-                     guidance_scale=10.0, height=512, width=512, safety_checker=None,
+                     guidance_scale=10.0, height=height, width=width, safety_checker=None,
                      generator=torch.Generator(device=DEVICE).manual_seed(seed))
     return result.images[0]
 
